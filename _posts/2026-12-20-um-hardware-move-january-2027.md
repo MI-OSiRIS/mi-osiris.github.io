@@ -14,8 +14,8 @@ On or about **Tuesday 12 January 2027** we will shut down the University of Mich
 **What to expect for OSiRIS storage**
 
 - **Your data should stay available.** It has copies at MSU and WSU, so CephFS and S3 keep working while the UM equipment is away, though they may be slower than usual.
-- **UM endpoints are unavailable during the move:** the UM S3 endpoint `rgw-um.osris.org`, the UM transfer host `um-xfer01.osris.org` and the UM Globus endpoints. Use the MSU or WSU endpoints instead (`rgw-msu.osris.org`, `rgw-wsu.osris.org`, `msu-xfer01.osris.org` or `wsu-xfer01.osris.org`). If you use `rgw.osris.org`, some connections may fail while UM is away; the MSU and WSU names are not affected.
-- **HORUS computing stops for about two days** at all sites.
+- **UM endpoints are unavailable during the move:** the UM S3 endpoint `rgw-um.osris.org`, the UM transfer and login host `um-xfer01.osris.org` and the UM Globus endpoints. Use the MSU or WSU endpoints instead (`rgw-msu.osris.org`, `rgw-wsu.osris.org`, `msu-xfer01.osris.org` or `wsu-xfer01.osris.org`). If you use `rgw.osris.org`, some connections may fail while UM is away; the MSU and WSU names are not affected.
+- **HORUS keeps running at MSU and WSU;** only the four UM compute nodes are off during the move (updated 20 December 2026).
 - **Other short interruptions are possible** while we restart the equipment and check it in its new location.
 
 As always with best-effort service, keep your own copy of any data you can't afford to lose. Questions: horus-help@umich.edu.
